@@ -77,17 +77,11 @@ This dashboard helps businesses:
 - Understand customer payment preferences.
 - Make better business decisions using data.
 
-## 📷 Dashboard Preview
-
-![Shopify E-Commerce Dashboard](Shopify%20E-Commerce%20Screenshot.webp)
-
 ## 📁 Project Files
 
-- `Shopify E-Commerce.pbix` – 
+- `Shopify E-Commerce.pbix` – https://github.com/Mowaseem272153/SHOPIFY-ECOMMERCE/blob/main/Shopify%20E-Commerce.pbix
 - `Shopify E-Commerce Screenshot – https://github.com/Mowaseem272153/SHOPIFY-ECOMMERCE/blob/main/Shopify%20E-Commerce%20Screenshot.png
 
 ## 👨‍💻 Conclusion
 
 This project demonstrates my practical skills in data analytics, data visualization, Power BI, Power Query, and DAX. It showcases how raw e-commerce data can be transformed into an interactive business intelligence dashboard to generate useful insights and support business growth.
-
-**#PowerBI #DataAnalytics #EcommerceAnalytics #Dashboard #BusinessIntelligence #DAX #DataVisualization**
