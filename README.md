@@ -83,8 +83,8 @@ This dashboard helps businesses:
 
 ## 📁 Project Files
 
-- `Shopify E-Commerce.pbix` – Power BI dashboard project file.
-- `Shopify E-Commerce Screenshot.webp` – Dashboard preview.
+- `Shopify E-Commerce.pbix` – 
+- `Shopify E-Commerce Screenshot – https://github.com/Mowaseem272153/SHOPIFY-ECOMMERCE/blob/main/Shopify%20E-Commerce%20Screenshot.png
 
 ## 👨‍💻 Conclusion
 
